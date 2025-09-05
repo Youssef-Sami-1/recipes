@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* Brand color will be updated to match the logo's dominant color */
+  --brand: #ffbb02;
+}
